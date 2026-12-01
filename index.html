@@ -1,0 +1,476 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FRECUENCIA GLOBAL - Especial Sir Michael Caine (1933–2026)</title>
+<meta name="description" content="Biografía, filmografía, palmarés y curiosidades de Sir Michael Caine. Material de referencia para un podcast homenaje.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#0f1b2d;        /* azul tinta, Támesis de noche */
+  --ink-2:#1b2c47;
+  --paper:#eef1f5;      /* gris azulado frío */
+  --card:#ffffff;
+  --red:#c8102e;        /* rojo cabina londinense */
+  --blue:#1f4e9c;
+  --mustard:#f2b705;
+  --muted:#5a6678;
+  --line:#d3d9e2;
+  --display:"Archivo Black","Arial Black",Impact,sans-serif;
+  --serif:"Source Serif 4",Georgia,"Times New Roman",serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--serif);font-size:18px;line-height:1.65}
+a{color:var(--blue)}
+:focus-visible{outline:3px solid var(--mustard);outline-offset:2px}
+.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+
+/* ---------- Hero ---------- */
+.hero{background:var(--ink);color:#fff;position:relative;overflow:hidden;padding:56px 0 0}
+.hero .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:32px;align-items:center}
+.hero h1{font-family:var(--display);font-weight:400;font-size:clamp(3rem,9vw,7rem);line-height:.92;margin:0 0 20px;letter-spacing:-.01em}
+.hero h1 small{display:block;font-size:.3em;letter-spacing:.02em;color:var(--mustard);margin-bottom:10px}
+.hero .show{display:inline-block;font-family:var(--display);font-size:clamp(.85rem,2.2vw,1.1rem);background:var(--red);color:#fff;padding:8px 16px;margin:0 0 28px;max-width:none}
+.hero .dates{font-size:1.25rem;color:#cdd6e4;margin:0 0 8px}
+.hero .lede{max-width:34ch;color:#cdd6e4;margin:0 0 36px}
+.hero svg{width:100%;height:auto;display:block}
+.stripe{height:14px;background:linear-gradient(90deg,var(--red) 0 33.3%,#fff 33.3% 66.6%,var(--blue) 66.6%)}
+
+/* ---------- Nav ---------- */
+.nav{position:sticky;top:0;z-index:20;background:var(--ink-2);border-bottom:1px solid #000}
+.nav ul{list-style:none;margin:0;padding:0;display:flex;gap:4px;overflow-x:auto}
+.nav a{display:block;color:#cdd6e4;text-decoration:none;font-family:var(--display);font-size:.82rem;padding:16px 16px;white-space:nowrap;border-bottom:4px solid transparent}
+.nav a:hover{color:#fff}
+.nav a.on{color:#fff;border-bottom-color:var(--red)}
+
+/* ---------- Secciones ---------- */
+section{padding:72px 0 8px}
+h2{font-family:var(--display);font-weight:400;font-size:clamp(2rem,5vw,3.2rem);line-height:1;margin:0 0 8px}
+h2 .n{color:var(--red);margin-right:.35em}
+h3{font-family:var(--display);font-weight:400;font-size:1.25rem;margin:36px 0 10px}
+.intro{color:var(--muted);max-width:62ch;margin:0 0 28px}
+p{max-width:68ch}
+
+/* ---------- Biografía ---------- */
+.bio{display:grid;grid-template-columns:260px 1fr;gap:40px;align-items:start}
+.portrait{position:relative;aspect-ratio:3/4;background:linear-gradient(160deg,var(--ink-2),var(--ink));border-radius:4px;overflow:hidden;color:#fff;display:flex;align-items:flex-end;padding:16px}
+.portrait img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.portrait span{position:relative;font-family:var(--display);font-size:1.1rem;line-height:1.1}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:12px;margin:20px 0 8px}
+.fact{background:var(--card);border-left:5px solid var(--red);padding:12px 16px}
+.fact b{display:block;font-family:var(--display);font-weight:400;font-size:.95rem}
+.fact span{color:var(--muted);font-size:.95rem}
+.timeline{list-style:none;margin:28px 0 0;padding:0;border-left:3px solid var(--ink)}
+.timeline li{position:relative;padding:0 0 22px 28px;max-width:70ch}
+.timeline li::before{content:"";position:absolute;left:-10px;top:8px;width:17px;height:17px;border-radius:50%;background:var(--mustard);border:3px solid var(--ink)}
+.timeline b{font-family:var(--display);font-weight:400;display:block;font-size:1.05rem}
+
+/* ---------- Filmografía ---------- */
+.tabs{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0 24px}
+.tab{font-family:var(--display);font-size:.85rem;border:2px solid var(--ink);background:transparent;color:var(--ink);padding:10px 18px;cursor:pointer;border-radius:999px}
+.tab[aria-selected="true"]{background:var(--ink);color:#fff}
+.tab:hover{background:var(--mustard);border-color:var(--ink);color:var(--ink)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:20px}
+.film{background:var(--card);border-radius:4px;overflow:hidden;display:flex;flex-direction:column;box-shadow:0 1px 0 var(--line)}
+.poster{position:relative;aspect-ratio:2/3;display:flex;flex-direction:column;justify-content:flex-end;padding:16px;color:#fff;overflow:hidden}
+.poster img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.poster .pt{position:relative;font-family:var(--display);font-size:1.5rem;line-height:1}
+.poster .py{position:relative;font-size:.95rem;opacity:.85;margin-top:6px}
+.c0{background:linear-gradient(160deg,#c8102e,#5b0a18)}
+.c1{background:linear-gradient(160deg,#1f4e9c,#0f1b2d)}
+.c2{background:linear-gradient(160deg,#7a5c00,#2b2100)}
+.c3{background:linear-gradient(160deg,#2f6b4f,#0e2a1f)}
+.c4{background:linear-gradient(160deg,#5a3a7a,#1c1230)}
+.c5{background:linear-gradient(160deg,#444c5a,#14181f)}
+.body{padding:14px 16px 18px}
+.body h4{font-family:var(--display);font-weight:400;font-size:1.05rem;line-height:1.15;margin:0}
+.body .es{color:var(--muted);font-size:.9rem;font-style:italic;margin:2px 0 8px}
+.body .role{font-size:.95rem;margin:0 0 4px}
+.body .meta{font-size:.85rem;color:var(--muted);margin:0 0 8px}
+.body .note{font-size:.95rem;margin:0}
+.tag{display:inline-block;font-size:.75rem;font-family:var(--display);padding:2px 8px;border-radius:999px;margin-right:6px}
+.tag.lead{background:var(--red);color:#fff}
+.tag.sup{background:var(--blue);color:#fff}
+.film.compact .body{padding-top:18px;border-top:5px solid var(--blue)}
+.film.compact.l .body{border-top-color:var(--red)}
+.count{color:var(--muted);margin:0 0 16px}
+
+/* ---------- Palmarés ---------- */
+.awards{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:20px}
+.panel{background:var(--card);padding:22px 24px;border-top:6px solid var(--ink)}
+.panel.gold{border-top-color:var(--mustard)}
+.panel h3{margin-top:0}
+.panel ul{margin:0;padding-left:1.1em}
+.panel li{margin-bottom:8px}
+.big{font-family:var(--display);font-size:3rem;line-height:1;margin:0}
+.big small{font-size:1rem;color:var(--muted);margin-left:8px}
+
+/* ---------- Curiosidades ---------- */
+.anec{columns:2 340px;column-gap:24px}
+.anec article{break-inside:avoid;background:var(--card);padding:18px 22px;margin:0 0 20px;border-left:5px solid var(--mustard)}
+.anec h3{margin:0 0 6px;font-size:1.1rem}
+.anec p{margin:0;max-width:none}
+
+/* ---------- Fuentes / pie ---------- */
+.notes{background:var(--card);padding:18px 24px;border-left:5px solid var(--blue);font-size:.95rem}
+footer{margin-top:72px;background:var(--ink);color:#cdd6e4;padding:36px 0 48px;font-size:.95rem}
+footer .wrap{display:flex;gap:24px;justify-content:space-between;flex-wrap:wrap}
+footer b{font-family:var(--display);font-weight:400;color:#fff}
+
+@media (max-width:760px){
+  .hero .wrap{grid-template-columns:1fr}
+  .hero svg{max-width:420px}
+  .bio{grid-template-columns:1fr}
+  .portrait{max-width:260px}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+@media print{.nav{display:none}.film,.panel,.anec article{break-inside:avoid}}
+</style>
+</head>
+<body>
+
+<header class="hero" id="inicio">
+  <div class="wrap">
+    <div>
+      <p class="show">FRECUENCIA GLOBAL - Especial Sir Michael Caine</p>
+      <h1><small>Sir</small>Michael<br>Caine</h1>
+      <p class="dates">14 de marzo de 1933 – 1 de diciembre de 2026</p>
+      <p class="lede">Material de referencia para el podcast homenaje: biografía, filmografía, palmarés y anécdotas.</p>
+    </div>
+    <!-- Las gafas de pasta de Harry Palmer: el icono de Caine -->
+    <svg viewBox="0 0 520 260" role="img" aria-label="Ilustración de unas gafas de pasta negras, como las de Harry Palmer">
+      <g fill="none" stroke="#fff" stroke-width="16" stroke-linejoin="round">
+        <path d="M30 80 H490" stroke-width="22" stroke-linecap="round"/>
+        <rect x="40" y="70" width="190" height="130" rx="28"/>
+        <rect x="290" y="70" width="190" height="130" rx="28"/>
+        <path d="M230 105 Q260 80 290 105" stroke-width="14"/>
+      </g>
+      <rect x="52" y="84" width="166" height="102" rx="20" fill="#f2b705" opacity=".16"/>
+      <rect x="302" y="84" width="166" height="102" rx="20" fill="#f2b705" opacity=".16"/>
+      <path d="M70 110 L120 110 M70 128 L100 128" stroke="#fff" stroke-width="6" stroke-linecap="round" opacity=".55"/>
+      <path d="M320 110 L370 110 M320 128 L350 128" stroke="#fff" stroke-width="6" stroke-linecap="round" opacity=".55"/>
+    </svg>
+  </div>
+  <div class="stripe" style="margin-top:48px"></div>
+</header>
+
+<nav class="nav" aria-label="Secciones">
+  <div class="wrap">
+    <ul>
+      <li><a href="#biografia">1 · Biografía</a></li>
+      <li><a href="#filmografia">2 · Filmografía</a></li>
+      <li><a href="#palmares">3 · Palmarés y premios</a></li>
+      <li><a href="#curiosidades">4 · Curiosidades y anécdotas</a></li>
+      <li><a href="#fuentes">Fuentes y notas</a></li>
+    </ul>
+  </div>
+</nav>
+
+<main class="wrap">
+
+<!-- ======================= 1. BIOGRAFÍA ======================= -->
+<section id="biografia">
+  <h2><span class="n">1</span>Biografía</h2>
+  <p class="intro">De un barrio obrero del sur de Londres a dos Óscar, un título de caballero y más de siete décadas en pantalla.</p>
+
+  <div class="bio">
+    <div class="portrait">
+      <img src="img/michael-caine.jpg" alt="Retrato de Michael Caine" onerror="this.remove()">
+      <span>Maurice Micklewhite<br>→ Michael Caine</span>
+    </div>
+    <div>
+      <p>Nació como <strong>Maurice Joseph Micklewhite</strong> el 14 de marzo de 1933 en Rotherhithe, un barrio humilde del sur de Londres. Su padre trabajaba como mozo en el mercado de pescado de Billingsgate y su madre como limpiadora y cocinera. Durante la Segunda Guerra Mundial fue evacuado a North Runcton (Norfolk), donde debutó en una función escolar. Dejó los estudios a los 16 años y trabajó como archivero y mensajero en una productora de cine.</p>
+      <p>Hizo el servicio militar entre 1951 y 1953 y combatió en la guerra de Corea con los Royal Fusiliers; regresó a casa tras contraer malaria. Después entró en el teatro desde abajo (ayudante de dirección en un teatro de repertorio, con el nombre artístico Michael Scott) y empezó a hacer papeles pequeños en televisión y cine; su primer papel acreditado fue en <em>A Hill in Korea</em> (1956). Ya en Londres tuvo que cambiar de nombre porque había otro Michael Scott: el definitivo, Caine, lo sacó de un cartel de <em>El motín del Caine</em>.</p>
+      <p>Su ruptura llegó con <strong>Zulú (1964)</strong>, donde, siendo un londinense de clase trabajadora, interpretó a un oficial aristocrático. Después encadenó <em>El expediente Ipcress</em> (1965) y <strong>Alfie</strong> (1966), que lo convirtieron en el rostro del Londres de los sesenta. Mantuvo su acento cockney cuando se esperaba el inglés «de manual», y eso fue parte de su sello.</p>
+      <p>Tras una larga carrera de protagonistas en los setenta (con una etapa en Estados Unidos a finales de la década por motivos fiscales) y una época irregular en los ochenta, con varios títulos alimenticios, resurgió con <em>Educando a Rita</em> y con su primer Óscar por <em>Hannah y sus hermanas</em>. En el siglo XXI se reinventó como el actor de reparto más querido del cine comercial: el Alfred de la trilogía de Batman de Christopher Nolan y parte de la «familia» de ese director.</p>
+      <p>Fue nombrado CBE en 1992 y caballero (Sir) en el año 2000. Anunció su retirada en octubre de 2023, tras estrenar <em>The Great Escaper</em>. En 2025 se informó de un posible regreso en <em>The Last Witch Hunter 2</em> y, en diciembre de ese año, volvió a insinuar su retirada al recibir un premio de honor en el Festival del Mar Rojo. Según el comunicado de su familia recogido por la prensa, falleció el 1 de diciembre de 2026, a los 93 años, en paz y en su casa, rodeado de su esposa, hijos y nietos.</p>
+
+      <div class="facts">
+        <div class="fact"><b>Nacimiento</b><span>14/03/1933, Rotherhithe (Londres)</span></div>
+        <div class="fact"><b>Fallecimiento</b><span>01/12/2026, a los 93 años</span></div>
+        <div class="fact"><b>Familia</b><span>Casado con Shakira Baksh desde 1973; dos hijas, Dominique y Natasha</span></div>
+        <div class="fact"><b>Libros</b><span>Memorias: «What’s It All About?» (1992), «The Elephant to Hollywood» (2010), «Blowing the Bloody Doors Off» (2018) y «Don’t Look Back, You’ll Trip Over» (2024). Novela: «Deadly Game» (2023)</span></div>
+      </div>
+
+      <h3>Línea del tiempo</h3>
+      <ul class="timeline">
+        <li><b>1933</b>Nace Maurice Micklewhite en Rotherhithe, Londres.</li>
+        <li><b>1951–1953</b>Servicio militar en el ejército británico, incluida la guerra de Corea.</li>
+        <li><b>1953–1956</b>Teatro de repertorio como Michael Scott; adopta el nombre de Michael Caine al llegar a Londres. Primer papel acreditado en cine: <em>A Hill in Korea</em> (1956).</li>
+        <li><b>1964</b>«Zulú»: primer papel de relieve en el cine.</li>
+        <li><b>1965–1969</b>«El expediente Ipcress», «Alfie» (primera nominación al Óscar) y «The Italian Job».</li>
+        <li><b>1971–1972</b>«Get Carter» y «Sleuth» (La huella), junto a Laurence Olivier; segunda nominación al Óscar.</li>
+        <li><b>1975</b>«El hombre que pudo reinar», con Sean Connery. A finales de los setenta se traslada a Estados Unidos por los impuestos británicos y vuelve unos ocho años después.</li>
+        <li><b>1976</b>Se hace copropietario de Langan’s Brasserie, en Londres.</li>
+        <li><b>1983–1986</b>«Educando a Rita» (nominación al Óscar) y primer Óscar, por «Hannah y sus hermanas».</li>
+        <li><b>1992</b>CBE y «The Muppet Christmas Carol», en el papel de Scrooge.</li>
+        <li><b>1999–2000</b>«Las normas de la casa de la sidra»: segundo Óscar. Nombrado caballero en 2000.</li>
+        <li><b>2005–2012</b>Alfred en la trilogía de Batman de Nolan.</li>
+        <li><b>2015</b>«La juventud» (Sorrentino): premio del cine europeo al mejor actor.</li>
+        <li><b>2023</b>«The Great Escaper», su última película estrenada; anuncia su retirada (13 de octubre).</li>
+        <li><b>2025</b>Premio de honor en el Festival del Mar Rojo; se habla de un regreso para «The Last Witch Hunter 2».</li>
+        <li><b>2026</b>Fallece el 1 de diciembre.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ======================= 2. FILMOGRAFÍA ======================= -->
+<section id="filmografia">
+  <h2><span class="n">2</span>Filmografía</h2>
+  <p class="intro">Más de 130 películas (la prensa habla de unas 160 contando todo). Aquí, una selección de los imprescindibles para el podcast. Filtra por tipo de papel.</p>
+
+  <div class="tabs" role="tablist" aria-label="Filtrar filmografía">
+    <button class="tab" role="tab" data-f="todas" id="tab-todas" aria-selected="true">Todas <span data-c="todas"></span></button>
+    <button class="tab" role="tab" data-f="principal" id="tab-principal" aria-selected="false">2.1 Rol principal <span data-c="principal"></span></button>
+    <button class="tab" role="tab" data-f="reparto" id="tab-reparto" aria-selected="false">2.2 Rol de reparto <span data-c="reparto"></span></button>
+  </div>
+  <p class="count" id="film-title" aria-live="polite"></p>
+  <div class="grid" id="films" role="tabpanel"></div>
+</section>
+
+<!-- ======================= 3. PALMARÉS ======================= -->
+<section id="palmares">
+  <h2><span class="n">3</span>Palmarés y premios</h2>
+  <p class="intro">Seis nominaciones al Óscar en cinco décadas distintas y dos estatuillas, ambas como actor de reparto. Los años de los premios son los de la película, no los de la gala.</p>
+
+  <div class="awards">
+    <div class="panel gold">
+      <h3>Premios Óscar</h3>
+      <p class="big">2<small>ganados · 6 nominaciones</small></p>
+      <ul>
+        <li><strong>Ganó</strong> mejor actor de reparto por <em>Hannah y sus hermanas</em> (película de 1986; gala de 1987).</li>
+        <li><strong>Ganó</strong> mejor actor de reparto por <em>Las normas de la casa de la sidra</em> (película de 1999; gala de 2000).</li>
+        <li>Nominado a mejor actor por <em>Alfie</em> (1966), <em>Sleuth</em> (1972), <em>Educando a Rita</em> (1983) y <em>El americano impasible</em> (2002).</li>
+        <li>Fue nominado a un Óscar de interpretación en cinco décadas distintas (años 60, 70, 80, 90 y 2000).</li>
+      </ul>
+    </div>
+    <div class="panel">
+      <h3>Globos de Oro</h3>
+      <p class="big">3<small>ganados</small></p>
+      <ul>
+        <li>Mejor actor (comedia o musical) por <em>Educando a Rita</em> (película de 1983).</li>
+        <li>Mejor actor de miniserie o película para TV por <em>Jack the Ripper</em> (producción de 1988).</li>
+        <li>Mejor actor (comedia o musical) por <em>Little Voice</em> (película de 1998).</li>
+        <li>Nominaciones, entre otras, por <em>Alfie</em>, <em>Sleuth</em>, <em>Hannah y sus hermanas</em>, <em>Un par de seductores</em>, <em>Las normas de la casa de la sidra</em> y <em>El americano impasible</em>.</li>
+      </ul>
+    </div>
+    <div class="panel">
+      <h3>BAFTA, SAG y Emmy</h3>
+      <ul>
+        <li><strong>BAFTA</strong> al mejor actor por <em>Educando a Rita</em> (película de 1983) y BAFTA Fellowship (2000). Otras nominaciones: <em>Ipcress</em>, <em>Alfie</em>, <em>Hannah y sus hermanas</em>, <em>Little Voice</em>, <em>Las normas de la casa de la sidra</em> y <em>El americano impasible</em>.</li>
+        <li><strong>Premio del Sindicato de Actores (SAG)</strong> al mejor actor de reparto por <em>Las normas de la casa de la sidra</em>.</li>
+        <li><strong>Emmy:</strong> tres nominaciones (<em>Jekyll &amp; Hyde</em>, <em>World War II: When Lions Roared</em> y <em>Mandela and de Klerk</em>).</li>
+      </ul>
+    </div>
+    <div class="panel">
+      <h3>Festivales y críticos</h3>
+      <ul>
+        <li><strong>Festival de San Sebastián:</strong> mejor actor por <em>Blood and Wine</em> (1996).</li>
+        <li><strong>Premio del Cine Europeo</strong> al mejor actor por <em>La juventud</em> (2015).</li>
+        <li><strong>Evening Standard</strong> al mejor actor por <em>Sleuth</em> (1972).</li>
+        <li>Premios de la crítica por <em>Alfie</em> (Kansas City y National Society of Film Critics, 1966) y por <em>El americano impasible</em> (críticos de Londres y San Francisco, 2002).</li>
+      </ul>
+    </div>
+    <div class="panel">
+      <h3>Honores y reconocimientos</h3>
+      <ul>
+        <li>CBE (1992) y caballero, «Sir» (2000).</li>
+        <li>Variety Club, contribución al mundo del espectáculo (2008).</li>
+        <li>Comendador de la Orden de las Artes y las Letras de Francia (2011).</li>
+        <li>Libertad honoraria del distrito londinense de Southwark (2012).</li>
+        <li>Golden Plate de la American Academy of Achievement (2017).</li>
+        <li>Premio de honor del Festival del Mar Rojo (2025).</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ======================= 4. CURIOSIDADES ======================= -->
+<section id="curiosidades">
+  <h2><span class="n">4</span>Curiosidades y anécdotas</h2>
+  <p class="intro">Historias para soltar en el micrófono. Varias proceden de las memorias y entrevistas del propio Caine.</p>
+
+  <div class="anec">
+    <article>
+      <h3>El apellido salió de un cartel de cine</h3>
+      <p>Su nombre artístico era Michael Scott, pero en Londres ya había otro actor con ese nombre. Hablando con su agente desde una cabina de Leicester Square, vio que en el cine de enfrente ponían <em>El motín del Caine</em> (con Humphrey Bogart) y se quedó con «Caine». Bromeó con que un árbol que le tapaba parte de la vista pudo haberlo dejado en «Michael Mutiny».</p>
+    </article>
+    <article>
+      <h3>«Not a lot of people know that»</h3>
+      <p>Nació como imitación: Peter Sellers la lanzó en el programa de Michael Parkinson en 1972, burlándose de la costumbre de Caine de soltar datos curiosos. Caine contó que Sellers llegó a usar su imitación como mensaje del contestador. Él acabó usándola con humor, incluso en <em>Educando a Rita</em>.</p>
+    </article>
+    <article>
+      <h3>El Óscar que recogió otro</h3>
+      <p>No fue a la gala de 1987 porque rodaba <em>Tiburón: la venganza</em> en las Bahamas, y Dianne Wiest recogió el premio por él. Después dijo que no había visto la película (por lo mala que le contaban que era), pero que sí había visto la casa que le había pagado.</p>
+    </article>
+    <article>
+      <h3>Un cockney haciendo de aristócrata</h3>
+      <p>Cy Endfield, director de <em>Zulú</em>, le dijo que no parecía un cockney sino un oficial, y le ofreció el papel del snob teniente Bromhead. Caine, londinense de origen humilde, hizo una prueba floja, pero se llevó el papel que lo hizo estrella.</p>
+    </article>
+    <article>
+      <h3>Harry Palmer, el anti-Bond</h3>
+      <p>Harry Palmer era un espía opuesto a 007: miope, con gafas de pasta, de clase obrera y que cocina en casa, algo casi revolucionario en 1965. Las gafas son hoy su imagen más reconocible.</p>
+    </article>
+    <article>
+      <h3>«¡Solo debíais volar las malditas puertas!»</h3>
+      <p>La frase de <em>The Italian Job</em> (1969) quedó segunda en una encuesta británica de 2002 sobre las frases más graciosas del cine. Y el final, con el autobús colgando de un precipicio, lleva décadas discutiéndose.</p>
+    </article>
+    <article>
+      <h3>Compañero de piso de Terence Stamp</h3>
+      <p>Antes de ser famoso se fue a vivir con otro joven actor cockney, Terence Stamp, y salía con él y con Peter O’Toole. En 1959 fue suplente de O’Toole en el teatro y heredó su papel cuando este se marchó a rodar <em>Lawrence de Arabia</em>.</p>
+    </article>
+    <article>
+      <h3>Dos actores, dos nominaciones</h3>
+      <p><em>Sleuth</em> (1972) es esencialmente un duelo entre Caine y Laurence Olivier, y ambos fueron nominados al Óscar. Décadas después, Caine interpretó al personaje de Olivier en el remake de 2007, con Jude Law en su antiguo papel.</p>
+    </article>
+    <article>
+      <h3>Scrooge «en serio»</h3>
+      <p>Dijo que iba a interpretar a Scrooge como si trabajara con la Royal Shakespeare Company: sin guiños a cámara y como si no hubiera marionetas alrededor. Aceptó, además, porque su hija podía verla.</p>
+    </article>
+    <article>
+      <h3>El amuleto de Christopher Nolan</h3>
+      <p>Caine actuó en ocho películas de Nolan: la trilogía de Batman, <em>El truco final</em>, <em>Origen</em>, <em>Interestelar</em>, <em>Dunkerque</em> (solo la voz de un piloto de la RAF) y <em>Tenet</em>. En <em>Interestelar</em> recita un célebre poema de Dylan Thomas.</p>
+    </article>
+    <article>
+      <h3>Más allá del cine</h3>
+      <p>Fue copropietario de Langan’s Brasserie desde 1976 y llegó a tener parte en siete restaurantes entre Reino Unido y EE. UU. Publicó <em>Acting in Film</em> (1990), una guía de interpretación para cámara, varios libros de curiosidades y cuatro memorias. En 1984 el grupo Madness le dedicó una canción, «Michael Caine», con muestras de su voz.</p>
+    </article>
+    <article>
+      <h3>El consejo de John Wayne</h3>
+      <p>La primera vez que pisó Hollywood, John Wayne le dio un consejo que no olvidó: hablar despacio y en tono bajo. Fue en el rodaje de <em>Gambit</em> (1966), su primera película allí.</p>
+    </article>
+  </div>
+</section>
+
+<!-- ======================= FUENTES ======================= -->
+<section id="fuentes">
+  <h2>Fuentes y notas</h2>
+  <div class="notes">
+    <p style="margin-top:0"><strong>Fallecimiento:</strong> información recogida de la prensa del 1 de diciembre de 2026, que cita un comunicado de la familia. Hasta el momento no se ha informado públicamente de la causa.
+      Consultas: <a href="https://emisorasunidas.com/farandula/2026/12/01/muere-el-actor-michael-caine-a-los-93-anos/">Emisoras Unidas</a>, <a href="https://elheraldodesaltillo.mx/2026/12/01/muere-michael-caine-leyenda-del-cine-britanico-a-los-93-anos/">El Heraldo de Saltillo</a>, <a href="https://www.libertaddigital.com/cultura/cine/2026-12-01/muere-el-legendario-actor-britanico-michael-caine-a-los-93-anos-7500528/">Libertad Digital</a>.</p>
+    <p><strong>Verificación (1 de diciembre de 2026):</strong> biografía, premios, honores y retirada contrastados con Wikipedia (<a href="https://en.wikipedia.org/wiki/Michael_Caine">biografía</a> y <a href="https://en.wikipedia.org/wiki/List_of_awards_and_nominations_received_by_Michael_Caine">palmarés</a>), Britannica, la BBC, Variety y The Guardian; títulos en España con <a href="https://decine21.com/biografias/michael-caine-5491">Decine21</a> y IMDb.</p>
+    <p><strong>Pendiente de contrastar:</strong> el título en España de algunas películas (por eso unas fichas solo llevan el título original), algunos nombres de personajes y la nota sobre un posible regreso en <em>The Last Witch Hunter 2</em> (se desconoce si llegó a rodar). Las citas de Caine están parafraseadas; para citar literal, usa la entrevista original.</p>
+    <p><strong>Imágenes:</strong> los pósters se cargan desde la carpeta <code>img/</code> (ver el README). Si falta el archivo, la tarjeta muestra una portada tipográfica.</p>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div><b>FRECUENCIA GLOBAL - Especial Sir Michael Caine</b><br>Guion de referencia del podcast homenaje · 1933–2026.</div>
+    <div>Gracias por las películas.</div>
+  </div>
+</footer>
+
+<script>
+/* ---------- Datos de la filmografía ----------
+   k: 'principal' (protagonista o coprotagonista) | 'reparto'
+   img: nombre del archivo en img/ (opcional) */
+const FILMS = [
+ {y:1964,t:'Zulu',es:'Zulú',r:'Teniente Gonville Bromhead',d:'Cy Endfield',k:'principal',img:'zulu.jpg',n:'Su gran salto. La defensa de Rorke’s Drift contra miles de guerreros zulúes, junto a Stanley Baker.'},
+ {y:1965,t:'The Ipcress File',es:'Ipcress, archivo confidencial',r:'Harry Palmer',d:'Sidney J. Furie',k:'principal',img:'ipcress-file.jpg',n:'El espía de gafas de pasta y clase obrera: el antídoto de Bond. Tendría cuatro secuelas, hasta 1996.'},
+ {y:1966,t:'Alfie',es:'Alfie',r:'Alfie Elkins',d:'Lewis Gilbert',k:'principal',img:'alfie.jpg',n:'Seductor cockney que habla a cámara. Primera nominación al Óscar; el propio Caine la citó como su favorita.'},
+ {y:1966,t:'Funeral in Berlin',es:'Funeral en Berlín',r:'Harry Palmer',d:'Guy Hamilton',k:'principal',n:'Segunda aventura de Harry Palmer, en plena Guerra Fría.'},
+ {y:1969,t:'The Italian Job',es:'Un trabajo en Italia',r:'Charlie Croker',d:'Peter Collinson',k:'principal',img:'italian-job.jpg',n:'El atraco con Minis por Turín y uno de los finales más debatidos del cine.'},
+ {y:1971,t:'Get Carter',es:'Asesino implacable',r:'Jack Carter',d:'Mike Hodges',k:'principal',img:'get-carter.jpg',n:'Cine negro británico de culto: la venganza de un gánster en Newcastle.'},
+ {y:1972,t:'Sleuth',es:'La huella',r:'Milo Tindle',d:'Joseph L. Mankiewicz',k:'principal',img:'sleuth.jpg',n:'Duelo a dos con Laurence Olivier. Nominación al Óscar para ambos.'},
+ {y:1975,t:'The Man Who Would Be King',es:'El hombre que pudo reinar',r:'Peachy Carnehan',d:'John Huston',k:'principal',img:'man-who-would-be-king.jpg',n:'Aventura de Kipling con su amigo Sean Connery, dirigida por John Huston. Clásico de la amistad en pantalla.'},
+ {y:1976,t:'The Eagle Has Landed',es:'Ha llegado el águila',r:'Coronel Kurt Steiner',d:'John Sturges',k:'principal',n:'Interpretó a un oficial paracaidista alemán en un plan para secuestrar a Churchill.'},
+ {y:1980,t:'Dressed to Kill',es:'Vestida para matar',r:'Dr. Robert Elliott',d:'Brian De Palma',k:'principal',n:'Thriller hitchcockiano, con una de las duplicidades más famosas de su carrera.'},
+ {y:1981,t:'Escape to Victory',es:'Evasión o victoria',r:'Capitán John Colby',d:'John Huston',k:'principal',n:'Prisioneros de guerra, un partido de fútbol… con Pelé y Sylvester Stallone.'},
+ {y:1983,t:'Educating Rita',es:'Educando a Rita',r:'Dr. Frank Bryant',d:'Lewis Gilbert',k:'principal',img:'educating-rita.jpg',n:'Profesor alcohólico y alumna brillante (Julie Walters). Premio BAFTA y Globo de Oro.'},
+ {y:1988,t:'Dirty Rotten Scoundrels',es:'Un par de seductores',r:'Lawrence Jamieson',d:'Frank Oz',k:'principal',n:'Comedia de timadores en la Riviera junto a Steve Martin. Nominación al Globo de Oro.'},
+ {y:1988,t:'Without a Clue',es:'',r:'Sherlock Holmes',d:'Thom Eberhardt',k:'principal',n:'Parodia en la que Holmes es un actor y el cerebro es Watson (Ben Kingsley).'},
+ {y:1992,t:'The Muppet Christmas Carol',es:'',r:'Ebenezer Scrooge',d:'Brian Henson',k:'principal',n:'Su Scrooge «en serio», rodeado de marionetas. Un clásico navideño.'},
+ {y:2002,t:'The Quiet American',es:'El americano impasible',r:'Thomas Fowler',d:'Phillip Noyce',k:'principal',n:'Adaptación de Graham Greene en el Vietnam colonial. Cuarta nominación al Óscar como actor principal.'},
+ {y:2007,t:'Sleuth',es:'La huella (remake de 2007)',r:'Andrew Wyke',d:'Kenneth Branagh',k:'principal',n:'Esta vez en el papel que interpretó Olivier, frente a Jude Law (el papel que él hizo en 1972).'},
+ {y:2009,t:'Harry Brown',es:'Harry Brown',r:'Harry Brown',d:'Daniel Barber',k:'principal',n:'Un viudo veterano se toma la justicia por su mano en un barrio degradado.'},
+ {y:2015,t:'Youth',es:'La juventud',r:'Fred Ballinger',d:'Paolo Sorrentino',k:'principal',img:'youth.jpg',n:'Un compositor retirado en un balneario alpino junto a Harvey Keitel. Premio del Cine Europeo al mejor actor.'},
+ {y:2017,t:'Going in Style',es:'Un golpe con estilo',r:'Joe Harding',d:'Zach Braff',k:'principal',n:'Tres jubilados (con Morgan Freeman y Alan Arkin) atracan un banco.'},
+ {y:2023,t:'The Great Escaper',es:'The Great Escaper',r:'Bernard Jordan',d:'Oliver Parker',k:'principal',img:'great-escaper.jpg',n:'Su última película estrenada: un veterano se escapa de una residencia para ir a Normandía. Con Glenda Jackson.'},
+
+ {y:1969,t:'Battle of Britain',es:'La batalla de Inglaterra',r:'Capitán de escuadrón Canfield',d:'Guy Hamilton',k:'reparto',n:'Piloto de la RAF en un reparto de grandes estrellas. Años después lo evocó en «Dunkerque».'},
+ {y:1977,t:'A Bridge Too Far',es:'Un puente lejano',r:'Teniente coronel Joe Vandeleur',d:'Richard Attenborough',k:'reparto',n:'Película bélica coral sobre la operación Market Garden.'},
+ {y:1986,t:'Hannah and Her Sisters',es:'Hannah y sus hermanas',r:'Elliot',d:'Woody Allen',k:'reparto',img:'hannah.jpg',n:'Su primer Óscar (lo recogió Dianne Wiest en su nombre): un marido infiel entre dos hermanas.'},
+ {y:1987,t:'Jaws: The Revenge',es:'Tiburón: la venganza',r:'Hoagie Newcombe',d:'Joseph Sargent',k:'reparto',n:'La peor de la saga, según él mismo, pero la que le pagó una casa. Por rodarla se perdió la gala de su primer Óscar.'},
+ {y:1998,t:'Little Voice',es:'Little Voice',r:'Ray Say',d:'Mark Herman',k:'principal',n:'Un representante de variedades sin escrúpulos. Globo de Oro al mejor actor (comedia o musical).'},
+ {y:1999,t:'The Cider House Rules',es:'Las normas de la casa de la sidra',r:'Dr. Wilbur Larch',d:'Lasse Hallström',k:'reparto',img:'cider-house.jpg',n:'Segundo Óscar: el médico que dirige un orfanato en Maine.'},
+ {y:2002,t:'Austin Powers in Goldmember',es:'Austin Powers en Miembro de Oro',r:'Nigel Powers',d:'Jay Roach',k:'reparto',n:'El padre espía de Austin: un guiño a Harry Palmer y los 60.'},
+ {y:2005,t:'Batman Begins',es:'Batman Begins',r:'Alfred Pennyworth',d:'Christopher Nolan',k:'reparto',img:'batman-begins.jpg',n:'Su Alfred, mayordomo y figura paterna de Bruce Wayne.'},
+ {y:2006,t:'The Prestige',es:'El truco final (El prestigio)',r:'John Cutter',d:'Christopher Nolan',k:'reparto',img:'prestige.jpg',n:'El ingeniero de trucos de magia, entre Christian Bale y Hugh Jackman.'},
+ {y:2006,t:'Children of Men',es:'Hijos de los hombres',r:'Jasper',d:'Alfonso Cuarón',k:'reparto',n:'Un hippie veterano en un futuro estéril y distópico.'},
+ {y:2008,t:'The Dark Knight',es:'El caballero oscuro',r:'Alfred Pennyworth',d:'Christopher Nolan',k:'reparto',img:'dark-knight.jpg',n:'Alfred y su famosa historia del bandido de Birmania.'},
+ {y:2010,t:'Inception',es:'Origen',r:'Profesor Miles',d:'Christopher Nolan',k:'reparto',img:'inception.jpg',n:'El suegro y mentor de Cobb (DiCaprio).'},
+ {y:2012,t:'The Dark Knight Rises',es:'El caballero oscuro: la leyenda renace',r:'Alfred Pennyworth',d:'Christopher Nolan',k:'reparto',n:'Cierre de la trilogía, con una de las escenas más emotivas de Alfred.'},
+ {y:2013,t:'Now You See Me',es:'Ahora me ves',r:'Arthur Tressler',d:'Louis Leterrier',k:'reparto',n:'El magnate que financia a los magos de la película.'},
+ {y:2014,t:'Interstellar',es:'Interestelar',r:'Profesor John Brand',d:'Christopher Nolan',k:'reparto',img:'interstellar.jpg',n:'El científico que impulsa la misión. Recita a Dylan Thomas.'},
+ {y:2015,t:'Kingsman: The Secret Service',es:'Kingsman: Servicio secreto',r:'Arthur',d:'Matthew Vaughn',k:'reparto',n:'El jefe de la agencia de espías: un homenaje a su pasado en el género.'},
+ {y:2017,t:'Dunkirk',es:'Dunkerque',r:'Piloto de la RAF (cameo de voz)',d:'Christopher Nolan',k:'reparto',n:'Su participación en la película de Nolan fue solo con la voz.'},
+ {y:2020,t:'Tenet',es:'Tenet',r:'Sir Michael Crosby',d:'Christopher Nolan',k:'reparto',n:'Un breve y elegante cameo en la película de Nolan.'}
+];
+FILMS.sort((a,b)=>a.y-b.y);
+
+const grid = document.getElementById('films');
+const title = document.getElementById('film-title');
+const tabs = [...document.querySelectorAll('.tab')];
+const labels = {todas:'Todas las películas seleccionadas (2)', principal:'Protagonista o coprotagonista (2.1)', reparto:'Actor de reparto (2.2)'};
+
+function card(f,i){
+  const lead = f.k==='principal';
+  const tag = `<span class="tag ${lead?'lead':'sup'}">${lead?'Principal':'Reparto'}</span>`;
+  const info = `<h4>${f.t}</h4>${f.es && f.es!==f.t ? `<p class="es">${f.es}</p>`:''}
+      <p class="role">${tag}${f.r}</p><p class="meta">${f.y} · Dir.: ${f.d}</p><p class="note">${f.n}</p>`;
+  if(f.img){
+    return `<article class="film"><div class="poster c${i%6}">
+        <img src="img/${f.img}" alt="Póster de ${f.t}" loading="lazy" onerror="this.remove()">
+        <span class="pt">${f.t}</span><span class="py">${f.y}</span></div>
+      <div class="body">${info}</div></article>`;
+  }
+  return `<article class="film compact ${lead?'l':''}"><div class="body">${info}</div></article>`;
+}
+
+function show(f){
+  if(!labels[f]) f='todas';
+  const list = f==='todas' ? FILMS : FILMS.filter(x=>x.k===f);
+  grid.innerHTML = list.map(card).join('');
+  grid.setAttribute('aria-labelledby','tab-'+f);
+  tabs.forEach(t=>t.setAttribute('aria-selected', String(t.dataset.f===f)));
+  title.textContent = labels[f].replace('(2)','') + ' · ' + list.length + ' títulos';
+}
+['todas','principal','reparto'].forEach(k=>{
+  const n = k==='todas' ? FILMS.length : FILMS.filter(x=>x.k===k).length;
+  document.querySelector(`[data-c="${k}"]`).textContent = '('+n+')';
+});
+tabs.forEach(t=>t.addEventListener('click',()=>{
+  show(t.dataset.f);
+  history.replaceState(null,'','#filmografia-'+t.dataset.f);
+}));
+
+/* Enlaces directos: #filmografia-principal, #filmografia-reparto */
+function fromHash(){
+  const m = location.hash.match(/^#filmografia-(todas|principal|reparto)$/);
+  show(m ? m[1] : 'todas');
+  if(m) document.getElementById('filmografia').scrollIntoView();
+}
+window.addEventListener('hashchange',fromHash);
+fromHash();
+
+/* ---------- Navegación: resalta la sección visible ---------- */
+const links = [...document.querySelectorAll('.nav a')];
+const io = new IntersectionObserver(es=>{
+  es.forEach(e=>{
+    if(e.isIntersecting){
+      links.forEach(a=>a.classList.toggle('on', a.getAttribute('href')==='#'+e.target.id));
+    }
+  });
+},{rootMargin:'-35% 0px -60% 0px'});
+document.querySelectorAll('main section').forEach(s=>io.observe(s));
+</script>
+</body>
+</html>
